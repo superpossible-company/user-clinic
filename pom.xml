@@ -125,7 +125,7 @@
     <dependency>
       <groupId>org.apache.logging.log4j</groupId>
       <artifactId>log4j-core</artifactId>
-      <version>2.14.1</version>
+      <version>2.25.3</version>
     </dependency>
 
     <!-- Tier 2 (imported, unused): commons-io 2.6 — CVE-2021-29425, medium -->
